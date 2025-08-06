@@ -19,7 +19,6 @@ export default {
     Home,
     About,
   },
-
   data() {
     return {
       componentName: "Home",
